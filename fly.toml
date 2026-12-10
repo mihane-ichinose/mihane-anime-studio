@@ -1,6 +1,7 @@
 # fly.toml file generated for mihane-anime-studio on 2022-11-09T23:25:46+08:00
 
 app = "mihane-anime-studio"
+primary_region = "iad"
 kill_signal = "SIGINT"
 kill_timeout = 5
 processes = []
@@ -42,7 +43,7 @@ processes = []
     timeout = "2s"
 
 [[vm]]
-  region = "ewr"
+  region = "iad"
 
 [[vm]]
   region = "nrt"
